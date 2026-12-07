@@ -1,0 +1,11 @@
+:root {
+    --color-bg : #0F1720; /*Fondo general*/
+    --color-surface : #1A2535; /* Tarjetas de espacios, opiniones y precios*/
+    --color-footer: #131D2A ; /*Pie de página*/
+    --color-accent: #FFB347; /* Botones, íconos, etiquetas, título destacado*/
+    --color-text : #FFFFFF ; /*Títulos y texto principa*/
+    --color-muted : #94A3B8; /* Párrafos secundarios*/
+    --color-on-accent: #0F1720; /*Texto sobre fondo ámbar*/
+    --color-error : #FF6B6B ; /*Campo de correo inválido*/
+
+}
