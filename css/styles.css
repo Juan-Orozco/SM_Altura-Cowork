@@ -19,6 +19,7 @@
     gap: 2rem;
     background-color: var(--color-bg);
     color: var(--color-text);
+    
 }
 
 .brand {
@@ -42,7 +43,8 @@
     min-height: 44px;
     color: var(--color-text);
     font-size: 0.95rem;
-    transition: color 180ms ease;
+    transition: color  ;
+     text-decoration: none; 
 }
 
 .main-nav a:hover,
@@ -58,7 +60,110 @@
 
 /*  Titulo */
 
-h1 h2 h3 h4 h5 h6 {
+#inicio h1   {
+    font-size: 4rem;
+    
+    color: var(--color-text);
+    
+    max-width: 800px;     /* la caja se hace angosta */
+  margin-inline: auto;  /* la caja se centra en la página */
+  text-align: center;  
+  
+  
+}
+
+
+/* Fondo */
+* {
+    background-color: var(--color-bg);
+}
+* h1, h2, h3, h4, h5, h6 {
     color: var(--color-text);
 }
+* p {
+    color: var(--color-muted);
+}
+
+
+.principal p{
+    max-width: 500px;    
+    margin-inline: auto;  
+    text-align: center; 
+    color: var(--color-muted);
+
+}
+
+.reserva {
+    margin-inline: auto;
+    text-align: center;
+    padding-top: 1rem;
+}
+
+.btn-reserva {
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+    border: none;
+    padding: 0.75rem 1.5rem;
+    
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color ;
+    border-radius: 250px;
+}
+
+.input-correo{
+    padding: 0.75rem 1rem;
+    font-size: 0.800rem;
+    border: 1px solid var(--color-muted);
+    border-radius: 250px;
+    margin-right: 0.5rem;
+}
+/* cards */
+
+
+
+
+#card {  
+  display: flex;          /* hijos en fila (es el valor por defecto) */
+  align-items: center;    /* centra texto e imagen en vertical */
+  gap: 48px;  
+  padding: 2rem;
+  
+}
+
+#card img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+
+    max-width: 100%;        /* la imagen no se sale de su mitad */
+    border-radius: 16px;  
+}
+
+.notica {
+    background-color: var(--color-accent);
+    display: inline-block;   /* para que respete padding vertical */
+    padding: 4px 12px;       /* MISMO valor arriba y abajo */
+    line-height: 1;          /* la línea mide lo mismo que la letra */
+    border-radius: 999px;
+    color: var(--color-on-accent);
+
+}
+
+#card div a{
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+    border: none;
+    padding: 0.75rem 1.5rem;
+    
+    
+    cursor: pointer;
+    transition: background-color ;
+    border-radius: 250px;
+    text-decoration: none;
+     display: inline-block;
+     padding: 4px 12px;  
+}
+
+
 

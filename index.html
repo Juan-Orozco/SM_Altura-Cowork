@@ -24,21 +24,27 @@
     </header>
 
     <main id="inicio">
-        <section aria-labelledby="titulo-principal">
+        <section aria-labelledby="titulo-principal" class="principal">
             <h1 id="titulo-principal">Espacios que impulsan tu forma de trabajar</h1>
             <p>Escritorios, oficinas y salas listas para que tu equipo se concentre, se reúna y crezca sin preocuparse por nada más.</p>
-            <form action="#reservar" method="get">
-                <label for="correo">Tu correo electrónico</label>
-                <input id="correo" name="correo" type="email" placeholder="tucorreo@ejemplo.com" required>
-                <button type="submit">Reservar visita</button>
+            
+            <form action="#reservar" method="get" class="reserva">
+                <input class="input-correo" id="correo" name="correo" type="email" placeholder="tucorreo@ejemplo.com" required>
+                <button class="btn-reserva" type="submit">Reservar visita</button>
             </form>
+
         </section>
 
-        <section id="nosotros" aria-labelledby="titulo-nosotros">
-            <p>Nosotros</p>
+
+        <section id="card">
+            
+        <div>
+            <p class="notica">Nosotros</p>
             <h2 id="titulo-nosotros">Un lugar pensado para concentrarte y conectar</h2>
             <p>Tenemos tres sedes en El Poblado, Laureles y Envigado con internet de fibra, café de origen y comunidad. Llegas con tu portátil y nosotros nos encargamos del resto.</p>
             <a href="#espacios">Ver espacios</a>
+        </div>
+        <img src="img/card1.png" alt="Personas trabajando en un espacio de coworking">
         </section>
 
         <section id="espacios" aria-labelledby="titulo-espacios">
