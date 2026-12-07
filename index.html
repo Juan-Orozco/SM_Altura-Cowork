@@ -4,14 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Conoce Altura Cowork: espacios de trabajo flexibles para tu equipo.">
+    <link rel="stylesheet" href="css/styles.css">
+    
     <title>Altura Cowork | Espacios de trabajo</title>
 </head>
 <body>
     <header id="cabecera">
-        <a href="#inicio" aria-labelledby="inicio-inicio">Altura Cowork</a>
+        <a href="#inicio" aria-label="Altura Cowork, inicio">Altura Cowork</a>
         <nav aria-label="Navegación principal">
             <ul>
-                <li><a href="#inicio" >Inicio</a></li>
+                <li><a href="#inicio">Inicio</a></li>
                 <li><a href="#nosotros">Nosotros</a></li>
                 <li><a href="#espacios">Espacios</a></li>
                 <li><a href="#preguntas">Preguntas</a></li>
@@ -21,8 +23,8 @@
         </nav>
     </header>
 
-    <main id="inicio-inicio">
-        <sectioni aria-labelledby="titulo-princpal">
+    <main id="inicio">
+        <section aria-labelledby="titulo-principal">
             <h1 id="titulo-principal">Espacios que impulsan tu forma de trabajar</h1>
             <p>Escritorios, oficinas y salas listas para que tu equipo se concentre, se reúna y crezca sin preocuparse por nada más.</p>
             <form action="#reservar" method="get">
@@ -30,7 +32,7 @@
                 <input id="correo" name="correo" type="email" placeholder="tucorreo@ejemplo.com" required>
                 <button type="submit">Reservar visita</button>
             </form>
-        </sectioni>
+        </section>
 
         <section id="nosotros" aria-labelledby="titulo-nosotros">
             <p>Nosotros</p>
@@ -65,44 +67,69 @@
             </ul>
         </section>
 
-        <section id="preguntas" aria-labelledby="titulo-preguntas">
-            <h2 id="titulo-preguntas">Preguntas frecuentes</h2>
-            <details>
-                <summary>¿Puedo visitar antes de pagar?</summary>
-                <p>Todos nuestros espacios incluyen internet de alta velocidad y acceso a las zonas comunes.</p>
-                
-            </details>
-            <details>
-                <summary>¿Que incluye la membresia?</summary>
-                <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus, consequuntur. </p>   
-            </details>
-            <details>
-                <summary>¿Puedo cambiar de plan?</summary>
-                <p>Sí, .</p>
-            </details>
-        </section>
-
-        <section id="opiniones" aria-labelledby="titulo-opiniones">
-            <h2 id="titulo-opiniones">Lo que dicen nuestros miembros</h2>
-            <article>
-                <blockquote>
-                    <p>Un espacio cómodo para trabajar y conectar con otras personas.</p>
-                </blockquote>
-                <p>Miembro de Altura Cowork</p>
-            </article>
-        </section>
-
         <section id="precios" aria-labelledby="titulo-precios">
             <h2 id="titulo-precios">Encuentra el plan ideal</h2>
             <p>Elige la opción que mejor se adapte a tu forma de trabajar.</p>
             <a href="#reservar">Consultar planes</a>
         </section>
 
-        <section id="reservar" aria-labelledby="titulo-reservar">
-            <h2 id="titulo-reservar">Conoce tu próximo espacio de trabajo</h2>
-            <p>Contáctanos para reservar una visita.</p>
-            <a href="mailto:hola@alturacowork.com">Escríbenos</a>
+        <section aria-label="Preguntas y novedades">
+            <section id="preguntas" aria-labelledby="titulo-preguntas">
+                <h2 id="titulo-preguntas">Preguntas frecuentes</h2>
+                <details>
+                    <summary>¿Puedo visitar antes de pagar?</summary>
+                    <p>Sí, puedes agendar una visita para conocer nuestros espacios antes de elegir un plan.</p>
+                </details>
+                <details>
+                    <summary>¿Qué incluye la membresía?</summary>
+                    <p>Incluye acceso a tu espacio de trabajo, internet de alta velocidad y zonas comunes.</p>
+                </details>
+                <details>
+                    <summary>¿Puedo cambiar de plan?</summary>
+                    <p>Sí, puedes cambiar de plan según las necesidades de tu equipo.</p>
+                </details>
+            </section>
+
+            <section aria-labelledby="titulo-boletin">
+                <h2 id="titulo-boletin">¿Quieres conocer Altura?</h2>
+                <p>Suscríbete a nuestro boletín y recibe eventos, promociones y novedades de la comunidad.</p>
+                <form action="#" method="post">
+                    <label for="correo-boletin">Tu correo electrónico</label>
+                    <input id="correo-boletin" name="correo" type="email" placeholder="tucorreo@ejemplo.com" required>
+                    <button type="submit">Suscribirme</button>
+                </form>
+            </section>
         </section>
+
+        <section id="opiniones" aria-labelledby="titulo-opiniones">
+            <p>Opiniones</p>
+            <h2 id="titulo-opiniones">Lo que dice nuestra comunidad</h2>
+            <div>
+                <article>
+                    <h3>Laura Mejía</h3>
+                    <p>Diseñadora freelance</p>
+                    <blockquote>
+                        <p>Desde que trabajo en Altura soy el doble de productiva. Y el café es buenísimo.</p>
+                    </blockquote>
+                </article>
+                <article>
+                    <h3>Andrés Cardona</h3>
+                    <p>CEO de una startup</p>
+                    <blockquote>
+                        <p>Pasamos de tres a doce personas sin cambiar de oficina. Crecieron con nosotros.</p>
+                    </blockquote>
+                </article>
+                <article>
+                    <h3>Sofía Rendón</h3>
+                    <p>Desarrolladora remota</p>
+                    <blockquote>
+                        <p>Encontré una comunidad increíble. Ya no trabajo sola desde la casa.</p>
+                    </blockquote>
+                </article>
+            </div>
+        </section>
+
+        
     </main>
 
 
@@ -129,16 +156,7 @@
 
 
     <footer id="final">
-        <a href="#inicio">Altura Cowork</a>
-        <p>Espacios para trabajar, crear y conectar.</p>
-        <nav aria-label="Navegación del pie de página">
-            <ul>
-                <li><a href="#espacios">Espacios</a></li>
-                <li><a href="#precios">Precios</a></li>
-                <li><a href="#reservar">Contacto</a></li>
-            </ul>
-        </nav>
-        <small>&copy; 2026 Altura Cowork. Todos los derechos reservados.</small>
+        
     </footer>
 </body>
 </html>
