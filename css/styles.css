@@ -167,3 +167,279 @@
 
 
 
+/* ------------------------------------------------ */
+/* Texto de la card (Nosotros) */
+
+#card div {
+    flex: 1;
+}
+
+#card img {
+    flex: 1;
+    min-width: 0;
+}
+
+#card h2 {
+    font-size: 2rem;
+    line-height: 1.2;
+    font-weight: 700;
+    max-width: 420px;
+    margin: 1rem 0;
+}
+
+#card div p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    max-width: 440px;
+    margin-bottom: 1.5rem;
+}
+
+.notica {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin: 0;
+}
+
+#card div a {
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 0.6rem 1.25rem;
+}
+
+/* ------------------------------------------------ */
+
+/* ------------------------------------------------ */
+/* Espacios */
+
+#espacios {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 48px;
+    align-content: center;
+    padding: 2rem;
+}
+
+#espacios > * {
+    grid-column: 1;
+}
+
+#espacios > p:first-child {
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+    justify-self: start;
+    padding: 4px 12px;
+    line-height: 1;
+    border-radius: 999px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin: 0;
+}
+
+#espacios h2 {
+    font-size: 2rem;
+    line-height: 1.2;
+    font-weight: 700;
+    max-width: 420px;
+    margin: 1rem 0;
+}
+
+#espacios ul {
+    grid-column: 2;
+    grid-row: 1 / span 3;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+#espacios li,
+#espacios article {
+    background-color: var(--color-surface);
+}
+
+#espacios article {
+    padding: 1.25rem 1.5rem;
+    border-radius: 12px;
+}
+
+#espacios h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0 0 0.25rem;
+    background-color: var(--color-surface);
+}
+
+#espacios article p {
+    font-size: 0.85rem;
+    margin: 0;
+    background-color: var(--color-surface);
+}
+
+/* ------------------------------------------------ */
+/* Precios */
+
+#precios {
+    padding: 3rem 2rem;
+    text-align: center;
+}
+
+#precios h2 {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+#precios p {
+    max-width: 500px;
+    margin-inline: auto;
+}
+
+#precios a {
+    display: inline-block;
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+    padding: 0.75rem 1.5rem;
+    border-radius: 250px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* ------------------------------------------------ */
+/* Preguntas y novedades */
+
+section[aria-label="Preguntas y novedades"] {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    padding: 2rem;
+}
+
+#preguntas h2,
+#titulo-boletin {
+    font-size: 1.75rem;
+    font-weight: 700;
+}
+
+#preguntas details {
+    border-top: 1px solid var(--color-surface);
+    padding: 1rem 0;
+}
+
+#preguntas summary {
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--color-text);
+}
+
+#preguntas details p {
+    font-size: 0.85rem;
+    margin: 0.75rem 0 0;
+}
+
+/* Boletin */
+
+section[aria-labelledby="titulo-boletin"] label {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--color-muted);
+    margin-bottom: 0.5rem;
+}
+
+section[aria-labelledby="titulo-boletin"] input {
+    padding: 0.75rem 1rem;
+    font-size: 0.8rem;
+    border: 1px solid var(--color-muted);
+    border-radius: 250px;
+    margin-right: 0.5rem;
+}
+
+section[aria-labelledby="titulo-boletin"] button {
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+    border: none;
+    padding: 0.75rem 1.5rem;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 250px;
+}
+
+/* ------------------------------------------------ */
+/* Opiniones */
+
+#opiniones {
+    padding: 3rem 2rem;
+}
+
+#opiniones > p {
+    color: var(--color-accent);
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin: 0;
+}
+
+#opiniones h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0.5rem 0 1.5rem;
+}
+
+#opiniones > div {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+#opiniones article,
+#opiniones article * {
+    background-color: var(--color-surface);
+}
+
+#opiniones article {
+    padding: 1.5rem;
+    border-radius: 12px;
+}
+
+#opiniones h3 {
+    font-size: 1rem;
+    margin: 0;
+}
+
+#opiniones blockquote {
+    margin: 1rem 0 0;
+    font-size: 0.9rem;
+}
+
+/* ------------------------------------------------ */
+
+/* Espacios: redondeo y filas */
+
+#espacios {
+    grid-template-rows: auto auto 1fr;
+}
+
+#espacios > * {
+    align-self: start;
+}
+
+#espacios ul {
+    align-self: center;
+}
+
+#espacios li {
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+#espacios article {
+    border-radius: 16px;
+}
+
+/* ------------------------------------------------ */
